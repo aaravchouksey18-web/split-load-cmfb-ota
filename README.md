@@ -38,4 +38,6 @@ Monte Carlo seeds are fixed, so results repeat.
 ## Authors
 Aarav Chouksey, Ankur Beohar, Devansh Joshi and Divyarth Jain, Department of ECE, VIT Bhopal University.
 
+This repository preserves the history of the [original collaborative project](https://github.com/divyarthjain/split-load-cmfb-ota). All four authors retain credit for the study.
+
 No licence has been chosen yet, so all rights are reserved.
