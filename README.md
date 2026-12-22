@@ -35,6 +35,8 @@ make all
 ```
 Monte Carlo seeds are fixed, so results repeat.
 
+For a lighter reproduction pass, `make figures` regenerates plots and numbers from the saved results. Use `make checks` to examine sensitivity to the escape-test criterion, transient time step and deliberate device mismatch. These checks are still schematic-level simulations, not process-qualified silicon validation.
+
 ## Authors
 Aarav Chouksey, Ankur Beohar, Devansh Joshi and Divyarth Jain, Department of ECE, VIT Bhopal University.
 
