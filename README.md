@@ -2,7 +2,9 @@
 
 Design study of a 0.9 V fully differential two-stage OTA for a gain-of-4 switched-capacitor stage (350 fF load), simulated in ngspice with 28-nm-class BSIM4 cards.
 
-![Schematic](docs/schematic.png)
+![Paired 45-corner maps of original and revised OTA sizing; six original stuck cases, none after revision.](docs/pvt-escape-map.svg)
+
+*Read the crosses by row: the six failures are all at −25 °C, across the three supplies in SS and SF. Sources: [original corner sweep](results/data/pvt_original.csv), [revised sweep](results/data/pvt.csv) and [nominal settling data](results/data/nominal.json).*
 
 ## Main result
 Only part of the first-stage load is driven by the common-mode feedback (CMFB). If that part is too small, the amplifier has a second stable state with **both outputs stuck at 0 V**. The original sizing has it in 6 of 45 process, voltage and temperature corners. The revised sizing removes it.
@@ -18,6 +20,9 @@ Only part of the first-stage load is driven by the common-mode feedback (CMFB). 
 > **Simulation only.** Schematic level, no layout, no silicon. The model cards are generic and have not been checked against a real process.
 
 ## What is here
+
+![Schematic](docs/schematic.png)
+
 | Path | Contents |
 |---|---|
 | `netlists/` | original and revised circuit (the revised one uses a 0.53 V reset level) |

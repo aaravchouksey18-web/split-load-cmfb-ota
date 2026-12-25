@@ -1,0 +1,140 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="430" viewBox="0 0 960 430" role="img" aria-labelledby="title desc">
+<title id="title">Where the outputs get stuck</title><desc id="desc">Two maps of 45 simulated process, supply and temperature corners. The original fails six points, all at minus 25 degrees Celsius, for SS and SF. The revised sizing fails none.</desc>
+<rect x="0" y="0" width="960" height="430" fill="#F5F0E5" stroke="none" stroke-width="1"/>
+<rect x="0" y="0" width="9" height="430" fill="#A44F32" stroke="none" stroke-width="1"/>
+<text x="30" y="32" fill="#A44F32" font-family="Menlo, Consolas, monospace" font-weight="500" font-size="14" text-anchor="start">SPLIT-LOAD CMFB  /  ANALOG CIRCUIT DESIGN</text>
+<line x1="30" y1="44" x2="930" y2="44" stroke="#302B26" stroke-width="1"/>
+<text x="30" y="93" fill="#302B26" font-family="Georgia, Times New Roman, serif" font-weight="400" font-size="39" text-anchor="start">Where the outputs get stuck</text>
+<text x="32" y="123" fill="#302B26" font-family="Helvetica, Arial, sans-serif" font-weight="400" font-size="17" text-anchor="start">A forced-low escape test exposes a second stable state that the nominal operating point can miss.</text>
+<line x1="31" y1="140" x2="929" y2="140" stroke="#C7BCAB" stroke-width="1"/>
+<line x1="31" y1="384" x2="929" y2="384" stroke="#C7BCAB" stroke-width="1"/>
+<text x="32" y="171" fill="#A44F32" font-family="Menlo, Consolas, monospace" font-weight="500" font-size="15" text-anchor="start">ORIGINAL  /  6 STUCK</text>
+<text x="108" y="195" fill="#302B26" font-family="Menlo, Consolas, monospace" font-weight="500" font-size="12" text-anchor="middle">0.81 V</text>
+<text x="180" y="195" fill="#302B26" font-family="Menlo, Consolas, monospace" font-weight="500" font-size="12" text-anchor="middle">0.90 V</text>
+<text x="252" y="195" fill="#302B26" font-family="Menlo, Consolas, monospace" font-weight="500" font-size="12" text-anchor="middle">0.99 V</text>
+<text x="32" y="217" fill="#302B26" font-family="Menlo, Consolas, monospace" font-weight="500" font-size="14" text-anchor="start">TT</text>
+<rect x="77" y="204" width="16" height="16" fill="#E1E1CF" stroke="#747C48" stroke-width="1"/>
+<rect x="96" y="204" width="16" height="16" fill="#E1E1CF" stroke="#747C48" stroke-width="1"/>
+<rect x="115" y="204" width="16" height="16" fill="#E1E1CF" stroke="#747C48" stroke-width="1"/>
+<rect x="149" y="204" width="16" height="16" fill="#E1E1CF" stroke="#747C48" stroke-width="1"/>
+<rect x="168" y="204" width="16" height="16" fill="#E1E1CF" stroke="#747C48" stroke-width="1"/>
+<rect x="187" y="204" width="16" height="16" fill="#E1E1CF" stroke="#747C48" stroke-width="1"/>
+<rect x="221" y="204" width="16" height="16" fill="#E1E1CF" stroke="#747C48" stroke-width="1"/>
+<rect x="240" y="204" width="16" height="16" fill="#E1E1CF" stroke="#747C48" stroke-width="1"/>
+<rect x="259" y="204" width="16" height="16" fill="#E1E1CF" stroke="#747C48" stroke-width="1"/>
+<text x="32" y="243" fill="#302B26" font-family="Menlo, Consolas, monospace" font-weight="500" font-size="14" text-anchor="start">FF</text>
+<rect x="77" y="230" width="16" height="16" fill="#E1E1CF" stroke="#747C48" stroke-width="1"/>
+<rect x="96" y="230" width="16" height="16" fill="#E1E1CF" stroke="#747C48" stroke-width="1"/>
+<rect x="115" y="230" width="16" height="16" fill="#E1E1CF" stroke="#747C48" stroke-width="1"/>
+<rect x="149" y="230" width="16" height="16" fill="#E1E1CF" stroke="#747C48" stroke-width="1"/>
+<rect x="168" y="230" width="16" height="16" fill="#E1E1CF" stroke="#747C48" stroke-width="1"/>
+<rect x="187" y="230" width="16" height="16" fill="#E1E1CF" stroke="#747C48" stroke-width="1"/>
+<rect x="221" y="230" width="16" height="16" fill="#E1E1CF" stroke="#747C48" stroke-width="1"/>
+<rect x="240" y="230" width="16" height="16" fill="#E1E1CF" stroke="#747C48" stroke-width="1"/>
+<rect x="259" y="230" width="16" height="16" fill="#E1E1CF" stroke="#747C48" stroke-width="1"/>
+<text x="32" y="269" fill="#302B26" font-family="Menlo, Consolas, monospace" font-weight="500" font-size="14" text-anchor="start">SS</text>
+<rect x="77" y="256" width="16" height="16" fill="#A44F32" stroke="#A44F32" stroke-width="1"/>
+<line x1="81" y1="260" x2="89" y2="268" stroke="#F5F0E5" stroke-width="1.8"/>
+<line x1="89" y1="260" x2="81" y2="268" stroke="#F5F0E5" stroke-width="1.8"/>
+<rect x="96" y="256" width="16" height="16" fill="#E1E1CF" stroke="#747C48" stroke-width="1"/>
+<rect x="115" y="256" width="16" height="16" fill="#E1E1CF" stroke="#747C48" stroke-width="1"/>
+<rect x="149" y="256" width="16" height="16" fill="#A44F32" stroke="#A44F32" stroke-width="1"/>
+<line x1="153" y1="260" x2="161" y2="268" stroke="#F5F0E5" stroke-width="1.8"/>
+<line x1="161" y1="260" x2="153" y2="268" stroke="#F5F0E5" stroke-width="1.8"/>
+<rect x="168" y="256" width="16" height="16" fill="#E1E1CF" stroke="#747C48" stroke-width="1"/>
+<rect x="187" y="256" width="16" height="16" fill="#E1E1CF" stroke="#747C48" stroke-width="1"/>
+<rect x="221" y="256" width="16" height="16" fill="#A44F32" stroke="#A44F32" stroke-width="1"/>
+<line x1="225" y1="260" x2="233" y2="268" stroke="#F5F0E5" stroke-width="1.8"/>
+<line x1="233" y1="260" x2="225" y2="268" stroke="#F5F0E5" stroke-width="1.8"/>
+<rect x="240" y="256" width="16" height="16" fill="#E1E1CF" stroke="#747C48" stroke-width="1"/>
+<rect x="259" y="256" width="16" height="16" fill="#E1E1CF" stroke="#747C48" stroke-width="1"/>
+<text x="32" y="295" fill="#302B26" font-family="Menlo, Consolas, monospace" font-weight="500" font-size="14" text-anchor="start">FS</text>
+<rect x="77" y="282" width="16" height="16" fill="#E1E1CF" stroke="#747C48" stroke-width="1"/>
+<rect x="96" y="282" width="16" height="16" fill="#E1E1CF" stroke="#747C48" stroke-width="1"/>
+<rect x="115" y="282" width="16" height="16" fill="#E1E1CF" stroke="#747C48" stroke-width="1"/>
+<rect x="149" y="282" width="16" height="16" fill="#E1E1CF" stroke="#747C48" stroke-width="1"/>
+<rect x="168" y="282" width="16" height="16" fill="#E1E1CF" stroke="#747C48" stroke-width="1"/>
+<rect x="187" y="282" width="16" height="16" fill="#E1E1CF" stroke="#747C48" stroke-width="1"/>
+<rect x="221" y="282" width="16" height="16" fill="#E1E1CF" stroke="#747C48" stroke-width="1"/>
+<rect x="240" y="282" width="16" height="16" fill="#E1E1CF" stroke="#747C48" stroke-width="1"/>
+<rect x="259" y="282" width="16" height="16" fill="#E1E1CF" stroke="#747C48" stroke-width="1"/>
+<text x="32" y="321" fill="#302B26" font-family="Menlo, Consolas, monospace" font-weight="500" font-size="14" text-anchor="start">SF</text>
+<rect x="77" y="308" width="16" height="16" fill="#A44F32" stroke="#A44F32" stroke-width="1"/>
+<line x1="81" y1="312" x2="89" y2="320" stroke="#F5F0E5" stroke-width="1.8"/>
+<line x1="89" y1="312" x2="81" y2="320" stroke="#F5F0E5" stroke-width="1.8"/>
+<rect x="96" y="308" width="16" height="16" fill="#E1E1CF" stroke="#747C48" stroke-width="1"/>
+<rect x="115" y="308" width="16" height="16" fill="#E1E1CF" stroke="#747C48" stroke-width="1"/>
+<rect x="149" y="308" width="16" height="16" fill="#A44F32" stroke="#A44F32" stroke-width="1"/>
+<line x1="153" y1="312" x2="161" y2="320" stroke="#F5F0E5" stroke-width="1.8"/>
+<line x1="161" y1="312" x2="153" y2="320" stroke="#F5F0E5" stroke-width="1.8"/>
+<rect x="168" y="308" width="16" height="16" fill="#E1E1CF" stroke="#747C48" stroke-width="1"/>
+<rect x="187" y="308" width="16" height="16" fill="#E1E1CF" stroke="#747C48" stroke-width="1"/>
+<rect x="221" y="308" width="16" height="16" fill="#A44F32" stroke="#A44F32" stroke-width="1"/>
+<line x1="225" y1="312" x2="233" y2="320" stroke="#F5F0E5" stroke-width="1.8"/>
+<line x1="233" y1="312" x2="225" y2="320" stroke="#F5F0E5" stroke-width="1.8"/>
+<rect x="240" y="308" width="16" height="16" fill="#E1E1CF" stroke="#747C48" stroke-width="1"/>
+<rect x="259" y="308" width="16" height="16" fill="#E1E1CF" stroke="#747C48" stroke-width="1"/>
+<text x="342" y="171" fill="#50582D" font-family="Menlo, Consolas, monospace" font-weight="500" font-size="15" text-anchor="start">REVISED  /  0 STUCK</text>
+<text x="418" y="195" fill="#302B26" font-family="Menlo, Consolas, monospace" font-weight="500" font-size="12" text-anchor="middle">0.81 V</text>
+<text x="490" y="195" fill="#302B26" font-family="Menlo, Consolas, monospace" font-weight="500" font-size="12" text-anchor="middle">0.90 V</text>
+<text x="562" y="195" fill="#302B26" font-family="Menlo, Consolas, monospace" font-weight="500" font-size="12" text-anchor="middle">0.99 V</text>
+<text x="342" y="217" fill="#302B26" font-family="Menlo, Consolas, monospace" font-weight="500" font-size="14" text-anchor="start">TT</text>
+<rect x="387" y="204" width="16" height="16" fill="#E1E1CF" stroke="#747C48" stroke-width="1"/>
+<rect x="406" y="204" width="16" height="16" fill="#E1E1CF" stroke="#747C48" stroke-width="1"/>
+<rect x="425" y="204" width="16" height="16" fill="#E1E1CF" stroke="#747C48" stroke-width="1"/>
+<rect x="459" y="204" width="16" height="16" fill="#E1E1CF" stroke="#747C48" stroke-width="1"/>
+<rect x="478" y="204" width="16" height="16" fill="#E1E1CF" stroke="#747C48" stroke-width="1"/>
+<rect x="497" y="204" width="16" height="16" fill="#E1E1CF" stroke="#747C48" stroke-width="1"/>
+<rect x="531" y="204" width="16" height="16" fill="#E1E1CF" stroke="#747C48" stroke-width="1"/>
+<rect x="550" y="204" width="16" height="16" fill="#E1E1CF" stroke="#747C48" stroke-width="1"/>
+<rect x="569" y="204" width="16" height="16" fill="#E1E1CF" stroke="#747C48" stroke-width="1"/>
+<text x="342" y="243" fill="#302B26" font-family="Menlo, Consolas, monospace" font-weight="500" font-size="14" text-anchor="start">FF</text>
+<rect x="387" y="230" width="16" height="16" fill="#E1E1CF" stroke="#747C48" stroke-width="1"/>
+<rect x="406" y="230" width="16" height="16" fill="#E1E1CF" stroke="#747C48" stroke-width="1"/>
+<rect x="425" y="230" width="16" height="16" fill="#E1E1CF" stroke="#747C48" stroke-width="1"/>
+<rect x="459" y="230" width="16" height="16" fill="#E1E1CF" stroke="#747C48" stroke-width="1"/>
+<rect x="478" y="230" width="16" height="16" fill="#E1E1CF" stroke="#747C48" stroke-width="1"/>
+<rect x="497" y="230" width="16" height="16" fill="#E1E1CF" stroke="#747C48" stroke-width="1"/>
+<rect x="531" y="230" width="16" height="16" fill="#E1E1CF" stroke="#747C48" stroke-width="1"/>
+<rect x="550" y="230" width="16" height="16" fill="#E1E1CF" stroke="#747C48" stroke-width="1"/>
+<rect x="569" y="230" width="16" height="16" fill="#E1E1CF" stroke="#747C48" stroke-width="1"/>
+<text x="342" y="269" fill="#302B26" font-family="Menlo, Consolas, monospace" font-weight="500" font-size="14" text-anchor="start">SS</text>
+<rect x="387" y="256" width="16" height="16" fill="#E1E1CF" stroke="#747C48" stroke-width="1"/>
+<rect x="406" y="256" width="16" height="16" fill="#E1E1CF" stroke="#747C48" stroke-width="1"/>
+<rect x="425" y="256" width="16" height="16" fill="#E1E1CF" stroke="#747C48" stroke-width="1"/>
+<rect x="459" y="256" width="16" height="16" fill="#E1E1CF" stroke="#747C48" stroke-width="1"/>
+<rect x="478" y="256" width="16" height="16" fill="#E1E1CF" stroke="#747C48" stroke-width="1"/>
+<rect x="497" y="256" width="16" height="16" fill="#E1E1CF" stroke="#747C48" stroke-width="1"/>
+<rect x="531" y="256" width="16" height="16" fill="#E1E1CF" stroke="#747C48" stroke-width="1"/>
+<rect x="550" y="256" width="16" height="16" fill="#E1E1CF" stroke="#747C48" stroke-width="1"/>
+<rect x="569" y="256" width="16" height="16" fill="#E1E1CF" stroke="#747C48" stroke-width="1"/>
+<text x="342" y="295" fill="#302B26" font-family="Menlo, Consolas, monospace" font-weight="500" font-size="14" text-anchor="start">FS</text>
+<rect x="387" y="282" width="16" height="16" fill="#E1E1CF" stroke="#747C48" stroke-width="1"/>
+<rect x="406" y="282" width="16" height="16" fill="#E1E1CF" stroke="#747C48" stroke-width="1"/>
+<rect x="425" y="282" width="16" height="16" fill="#E1E1CF" stroke="#747C48" stroke-width="1"/>
+<rect x="459" y="282" width="16" height="16" fill="#E1E1CF" stroke="#747C48" stroke-width="1"/>
+<rect x="478" y="282" width="16" height="16" fill="#E1E1CF" stroke="#747C48" stroke-width="1"/>
+<rect x="497" y="282" width="16" height="16" fill="#E1E1CF" stroke="#747C48" stroke-width="1"/>
+<rect x="531" y="282" width="16" height="16" fill="#E1E1CF" stroke="#747C48" stroke-width="1"/>
+<rect x="550" y="282" width="16" height="16" fill="#E1E1CF" stroke="#747C48" stroke-width="1"/>
+<rect x="569" y="282" width="16" height="16" fill="#E1E1CF" stroke="#747C48" stroke-width="1"/>
+<text x="342" y="321" fill="#302B26" font-family="Menlo, Consolas, monospace" font-weight="500" font-size="14" text-anchor="start">SF</text>
+<rect x="387" y="308" width="16" height="16" fill="#E1E1CF" stroke="#747C48" stroke-width="1"/>
+<rect x="406" y="308" width="16" height="16" fill="#E1E1CF" stroke="#747C48" stroke-width="1"/>
+<rect x="425" y="308" width="16" height="16" fill="#E1E1CF" stroke="#747C48" stroke-width="1"/>
+<rect x="459" y="308" width="16" height="16" fill="#E1E1CF" stroke="#747C48" stroke-width="1"/>
+<rect x="478" y="308" width="16" height="16" fill="#E1E1CF" stroke="#747C48" stroke-width="1"/>
+<rect x="497" y="308" width="16" height="16" fill="#E1E1CF" stroke="#747C48" stroke-width="1"/>
+<rect x="531" y="308" width="16" height="16" fill="#E1E1CF" stroke="#747C48" stroke-width="1"/>
+<rect x="550" y="308" width="16" height="16" fill="#E1E1CF" stroke="#747C48" stroke-width="1"/>
+<rect x="569" y="308" width="16" height="16" fill="#E1E1CF" stroke="#747C48" stroke-width="1"/>
+<line x1="622" y1="159" x2="622" y2="360" stroke="#C7BCAB" stroke-width="1"/>
+<text x="644" y="177" fill="#A44F32" font-family="Menlo, Consolas, monospace" font-weight="500" font-size="13" text-anchor="start">NOMINAL TRADE-OFF</text>
+<text x="644" y="218" fill="#302B26" font-family="Helvetica, Arial, sans-serif" font-weight="400" font-size="18" text-anchor="start">Settling time</text>
+<text x="644" y="249" fill="#302B26" font-family="Georgia, Times New Roman, serif" font-weight="400" font-size="25" text-anchor="start">6.30 → 7.31 ns</text>
+<text x="644" y="289" fill="#302B26" font-family="Helvetica, Arial, sans-serif" font-weight="400" font-size="18" text-anchor="start">Overshoot</text>
+<text x="644" y="321" fill="#302B26" font-family="Georgia, Times New Roman, serif" font-weight="400" font-size="25" text-anchor="start">3.0 → 7.6%</text>
+<text x="32" y="353" fill="#302B26" font-family="Menlo, Consolas, monospace" font-weight="500" font-size="13" text-anchor="start">In each voltage group: −25 / 27 / 85 °C, left to right.</text>
+<text x="32" y="372" fill="#302B26" font-family="Menlo, Consolas, monospace" font-weight="500" font-size="13" text-anchor="start">Cross = stuck in forced-low test; pale square = escaped.</text>
+<text x="31" y="411" fill="#302B26" font-family="Menlo, Consolas, monospace" font-weight="500" font-size="13" text-anchor="start">SCHEMATIC SIMULATION   /   Generic 28-nm-class models; no fabricated silicon</text>
+</svg>
